@@ -1,5 +1,8 @@
 # External Tabless
 
+> [!NOTE]
+> This project is no longer maintained. Something changed in Chrome, and this extension no longer works. It was the equivalent of Firefox's [`browser.link.open_external=2`](https://kb.mozillazine.org/Browser.link.open_external).
+
 This extension forces all URLs opened from outside Chrome to launch in a new
 window.
 
